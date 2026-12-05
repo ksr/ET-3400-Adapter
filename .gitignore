@@ -1,0 +1,7 @@
+.DS_Store
+fp-info-cache
+*-backups/
+*.kicad_prl
+*.lck
+*.b#?
+*.s#?

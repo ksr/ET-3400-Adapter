@@ -13,8 +13,10 @@ An adapter to replace the original ROM in the Heathkit ET-3400 (a Motorola 6800 
 - V1.1 was made and built: the photo above (2020-12-26) shows it in the trainer with a 2716 fitted and the displays
   lit.
 - This repository was made on 2026-12-05 as a clean copy of the project folder. On GitHub it is
-  `ksr/ET-3400-Adapter` (private). The first repository, `ksr/ET-3400-EPROM-Adapter` (2020, private), is left as it
-  is; nothing of its history is here.
+  `ksr/ET-3400-Adapter`, **public** since 2026-12-05. It holds Ken's own work only: nothing that is someone else's
+  copyright (ROM images, manuals) is to be added to it. Those are kept privately, see
+  [Not in this repository](#not-in-this-repository).
+- The first repository of 2020 is private and is left as it is; nothing of its history is here.
 - **This is a built board. Nothing in the design is to be changed without asking Ken first.**
 - Ken asked on 2026-12-05 for a KiCad version of the V1.1 schematic and board. It is in `hardware/kicad/v1.1/`: a
   conversion only, see [KiCad version](#kicad-version) below.
@@ -121,8 +123,10 @@ was changed and why, every difference, and every finding of KiCad's checks.
 
 ## Not in this repository
 
-- ROM images. The images used with the adapter hold Heathkit's code, so they are kept in the private repository
-  `private-resources`, under `ET-3400-EPROM-Adapter/roms/`.
+The material that is someone else's copyright is not published. Ken keeps it in his private repository
+`private-resources`, under `ET-3400-EPROM-Adapter/`:
+
+- ROM images. The images used with the adapter hold Heathkit's code.
 - Heathkit's manuals.
 
 ## Open questions

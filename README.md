@@ -100,7 +100,7 @@ files are unchanged and stay the originals.
   `74LS20N` and `74LS138N` again; and the three chip types are back on the silkscreen layer, where the built board
   has them.
 - **One visible difference remains:** KiCad wants a number at the end of a reference, so `CONNECTOR` became
-  `CONNECTOR0`, on the schematic and on the board's silkscreen. Whether to change that is Ken's choice.
+  `CONNECTOR0`, on the schematic and on the board's silkscreen. Ken decided on 2026-12-05 to leave it so.
 - KiCad's ERC and DRC have findings (41 and 377, plus 51 where schematic and board are named differently). None
   is a wrong or missing connection; most are the 6 mil tracks of 2020 against KiCad's default minimum of 0.2 mm.
 

@@ -137,6 +137,11 @@ The material that is someone else's copyright is not published. Ken keeps it in 
 - **What the labels stand for.** F0, F4, F8 and FC read as the high byte of each block's start address (F000, F400,
   F800, FC00). The original files say only "1K blocks".
 
+## Licence
+
+Ken's design, documents and photos are CC BY 4.0, the scripts in `tools/` MIT; the Eagle library parts inside the
+design files are other people's: [`LICENSE.md`](LICENSE.md).
+
 ## About these files
 
 The design is Ken Rother's. Claude (Anthropic's AI assistant) made this clean copy from Ken's project folder and wrote

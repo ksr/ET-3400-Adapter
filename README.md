@@ -15,7 +15,8 @@ An adapter to replace the original ROM in the Heathkit ET-3400 (a Motorola 6800 
 - This repository was made on 2026-12-05 as a clean copy of the project folder. The first repository of this name
   (2020, on GitHub) is private; nothing of its history is here.
 - **This is a built board. Nothing in the design is to be changed without asking Ken first.**
-- Ken asked on 2026-12-05 for a KiCad version of the V1.1 schematic and board. It is not in this repository yet.
+- Ken asked on 2026-12-05 for a KiCad version of the V1.1 schematic and board. It is in `hardware/kicad/v1.1/`: a
+  conversion only, see [KiCad version](#kicad-version) below.
 
 ## How it works
 
@@ -74,11 +75,39 @@ The board is 66.02 x 36.5 mm, two layers. Its silkscreen reads `3400-2732 Adapte
 |---|---|
 | `hardware/eagle/v1.1/` | The current design: `3400.sch` and `3400.brd` (Eagle 9.6.2), unchanged from 2020 |
 | `hardware/eagle/v1.0-do-not-use/` | V1's `3400.sch` and `3400.brd`, kept as a record. The circuit is the same as V1.1; the connector sits 3.81 mm from where V1.1 has it, and the adapter overlaps the trainer's LEDs. No gerbers are kept for it |
+| `hardware/kicad/v1.1/` | V1.1 converted to KiCad 10 on 2026-12-05: project, schematic, board, the symbols the import made, KiCad's ERC and DRC reports, and `CONVERSION.md`, which lists everything checked and every difference |
 | `hardware/gerbers-v1.1-2020/` | The gerbers and drill file exported from Eagle on 2020-12-15, the ones the V1.1 boards were made from |
-| `docs/` | `schematic-v1.1.png` and `board-v1.1.png`, made from Eagle's PDF prints of 2020-12-31 |
+| `docs/` | `schematic-v1.1.png` and `board-v1.1.png`, made from Eagle's PDF prints of 2020-12-31; `schematic-v1.1-kicad.pdf` and `board-v1.1-kicad-top.png` / `-bottom.png`, made from the KiCad files |
 | `photos/` | The V1.1 board fitted in the trainer, and the bare V1.1 board (2020-12-26) |
+| `tools/` | The scripts used for the KiCad conversion: two that compare the KiCad files with the Eagle files, two that made the changes listed below |
 
 ![The board, V1.1](docs/board-v1.1.png)
+
+## KiCad version
+
+`hardware/kicad/v1.1/` holds V1.1 as a KiCad 10 project, converted from the Eagle files on 2026-12-05. The Eagle
+files are unchanged and stay the originals.
+
+- **It is a conversion only.** No part was moved and no track was re-routed. Ken's layout rules for new boards
+  were not applied to it: this is a built board, and the KiCad files describe it as it is.
+- **Nothing in it was made for a fab.** There are no gerbers from KiCad. A board is made from
+  `hardware/gerbers-v1.1-2020/`, the files the built boards came from.
+- **Checked against Eagle:** the same 13 parts; all 104 pads and 18 vias at the same positions with the same
+  drills; the same 273 track segments; the same 38 nets, pad for pad, on the board and on the schematic; the same
+  outline, 66.02 x 36.5 mm.
+- **Three things were put right after the import**, because the import lost them: the supply pins of IC1, IC2 and
+  IC4 are now drawn on the schematic (Eagle connects them without drawing them, KiCad does not); IC2 and IC4 read
+  `74LS20N` and `74LS138N` again; and the three chip types are back on the silkscreen layer, where the built board
+  has them.
+- **One visible difference remains:** KiCad wants a number at the end of a reference, so `CONNECTOR` became
+  `CONNECTOR0`, on the schematic and on the board's silkscreen. Whether to change that is Ken's choice.
+- KiCad's ERC and DRC have findings (41 and 377, plus 51 where schematic and board are named differently). None
+  is a wrong or missing connection; most are the 6 mil tracks of 2020 against KiCad's default minimum of 0.2 mm.
+
+[`hardware/kicad/v1.1/CONVERSION.md`](hardware/kicad/v1.1/CONVERSION.md) has the full list: how it was made, what
+was changed and why, every difference, and every finding of KiCad's checks.
+
+![The KiCad board, top, bare](docs/board-v1.1-kicad-top.png)
 
 ## How to build and use it
 
@@ -106,4 +135,4 @@ The board is 66.02 x 36.5 mm, two layers. Its silkscreen reads `3400-2732 Adapte
 ## About these files
 
 The design is Ken Rother's. Claude (Anthropic's AI assistant) made this clean copy from Ken's project folder and wrote
-this README from his files.
+this README from his files. Claude also made the KiCad conversion and its checks.

@@ -1,0 +1,135 @@
+ERC report (2026-12-05T16:00:15, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(104.14 mm, 55.88 mm): Symbol #GND1 Pin 1 [GND, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(104.14 mm, 96.52 mm): Symbol #P+1 Pin 1 [VCC, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(134.62 mm, 124.46 mm): Symbol IC4 Pin 11 [Y4, Output, Inverted]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(134.62 mm, 127.00 mm): Symbol IC4 Pin 10 [Y5, Output, Inverted]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(134.62 mm, 129.54 mm): Symbol IC4 Pin 9 [Y6, Output, Inverted]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(134.62 mm, 132.08 mm): Symbol IC4 Pin 7 [Y7, Output, Inverted]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(48.26 mm, 142.24 mm): Symbol IC1 [2732]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(58.42 mm, 142.24 mm): Symbol IC2 [7420NLS]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(68.58 mm, 142.24 mm): Symbol IC4 [74138NLS]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(78.74 mm, 142.24 mm): Symbol C1 [C-US025-024X044]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(86.36 mm, 142.24 mm): Symbol C2 [C-US025-024X044]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(93.98 mm, 142.24 mm): Symbol C3 [C-US025-024X044]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(119.38 mm, 78.74 mm): Symbol CONNECTOR0 [DIL24-6]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(121.92 mm, 121.92 mm): Symbol IC4 [74138NLS]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(127.00 mm, 63.50 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(127.00 mm, 66.04 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(127.00 mm, 68.58 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(127.00 mm, 71.12 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(127.00 mm, 73.66 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(127.00 mm, 76.20 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(127.00 mm, 78.74 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(127.00 mm, 81.28 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(127.00 mm, 83.82 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(127.00 mm, 86.36 mm): Horizontal Wire, length 5.08 mm
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(152.40 mm, 119.38 mm): Symbol JP1 [PINHD-2X4]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(152.40 mm, 134.62 mm): Symbol R1 [R-US_0207/10]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(152.40 mm, 139.70 mm): Symbol R2 [R-US_0207/10]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(152.40 mm, 144.78 mm): Symbol R3 [R-US_0207/10]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(152.40 mm, 149.86 mm): Symbol R4 [R-US_0207/10]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(177.80 mm, 139.70 mm): Symbol JP2 [PINHD-1X4]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(180.34 mm, 119.38 mm): Symbol IC2 [7420NLS]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(190.50 mm, 78.74 mm): Symbol IC1 [2732]
+[footprint_link_issues]: The current configuration does not include the footprint library '3400'
+    ; warning
+    @(205.74 mm, 119.38 mm): Symbol IC2 [7420NLS]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(200.66 mm, 60.96 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(200.66 mm, 63.50 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(200.66 mm, 66.04 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(200.66 mm, 68.58 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(200.66 mm, 71.12 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(200.66 mm, 73.66 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(200.66 mm, 76.20 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(200.66 mm, 78.74 mm): Horizontal Wire, length 10.16 mm
+
+ ** ERC messages: 41  Errors 6  Warnings 35
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

@@ -2494,7 +2494,7 @@
 		(property "Value" "74LS138N"
 			(at -3.683 0.635 0)
 			(unlocked yes)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "fda87d2e-6061-4d77-bc28-465f17561843")
 			(effects
 				(font
@@ -3379,7 +3379,7 @@
 		(property "Value" "2732/2716"
 			(at 0.127 4.699 0)
 			(unlocked yes)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "7bb80a7d-ebba-44fd-bc21-0fffa92f69ac")
 			(effects
 				(font
@@ -3973,7 +3973,7 @@
 		(property "Value" "74LS20N"
 			(at -2.921 0.635 0)
 			(unlocked yes)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "1a5d8865-424a-487e-aeb1-d8e99ed6da3b")
 			(effects
 				(font

@@ -58,9 +58,8 @@ netlist of the schematic with the Eagle schematic and the Eagle board.
 ## Differences that remain
 
 - **`CONNECTOR` is `CONNECTOR0`.** KiCad wants a reference to end in a number, so both imports added a 0. On the
-  KiCad board's silkscreen the text therefore reads `CONNECTOR0`; the built board reads `CONNECTOR`. Not changed:
-  it is Ken's choice whether to leave it, or to give the part a reference KiCad accepts and print `CONNECTOR` as
-  plain text.
+  KiCad board's silkscreen the text therefore reads `CONNECTOR0`; the built board reads `CONNECTOR`. Ken decided on
+  2026-12-05 to leave it as `CONNECTOR0`.
 - **Net names.** Ten nets that Eagle named itself (`N$1` ... `N$14`) have Eagle's names on the KiCad board and
   KiCad's own names on the KiCad schematic (`Net-(IC2A-O)` and the like). The connections are the same.
 - **Lettering.** KiCad draws text with its own font, so silkscreen letters are not stroke for stroke Eagle's.

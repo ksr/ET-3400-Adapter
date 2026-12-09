@@ -12,12 +12,12 @@ for a fab: there are no gerbers from KiCad. The gerbers the boards were made fro
 
 | Step | How | Commit |
 |---|---|---|
-| Schematic | KiCad's standalone Schematic Editor, File > Import > Non-KiCad Schematic, then Save | `23d15ec` (as imported) |
-| Board | `kicad-cli pcb import --format eagle` | `23d15ec` (as imported) |
-| Supply pins of IC1, IC2 and IC4 drawn; IC2's and IC4's type text put back | `tools/place_power_units.py` | the commit after `23d15ec` |
-| The three chip types put back on the silkscreen layer | `tools/values_to_silk.py` | the commit after `23d15ec` |
+| Schematic | KiCad's standalone Schematic Editor, File > Import > Non-KiCad Schematic, then Save | `5f6cbf3` (as imported) |
+| Board | `kicad-cli pcb import --format eagle` | `5f6cbf3` (as imported) |
+| Supply pins of IC1, IC2 and IC4 drawn; IC2's and IC4's type text put back | `tools/place_power_units.py` | the commit after `5f6cbf3` |
+| The three chip types put back on the silkscreen layer | `tools/values_to_silk.py` | the commit after `5f6cbf3` |
 
-The first commit is the import exactly as KiCad produced it, so `git diff 23d15ec -- hardware/kicad` shows
+The first commit is the import exactly as KiCad produced it, so `git diff 5f6cbf3 -- hardware/kicad` shows
 everything that was changed afterwards.
 
 ## What was changed after the import, and why
